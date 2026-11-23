@@ -24,3 +24,15 @@ c) Análise de código: O trecho 'while (condicao);' (com ponto-e-vírgula ao fi
 compilação ou um erro de lógica? Explique detalhadamente o que ocorre durante a execução
 se condicao for verdadeira.
 R: Erro lógico. Não acarreta em erro sintático, mas pode trazer bugs e travar sua aplicação de forma inesperada. O trecho de código no texto pode rodar interminavelmente sem nenhum trecho de código dentro de si mesmo. Ou seja, não há tratamento para parar o loop de forma segura.
+
+#include <stdlib.h>
+int main() {
+int i;
+for (i = 1; i < 10; i++) {
+int soma = 0;
+soma += i * i;
+}
+printf("Soma final = %d\n", soma);
+system("PAUSE");
+return 0;
+}
